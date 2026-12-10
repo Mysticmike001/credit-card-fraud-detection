@@ -31,7 +31,7 @@ Random Forest had the highest F1-score in all five folds and achieved a holdout 
 
 ## Run the notebook
 
-1. Download and extract `creditcard.csv` from Kaggle into the same directory as the notebook.
+1. Download [`creditcard.csv`](https://github.com/Mysticmike001/credit-card-fraud-detection/releases/download/dataset-v1/creditcard.csv) directly from this project’s GitHub release and place it in the same directory as the notebook.
 2. In a Python environment, install the dependencies and start JupyterLab.
 
    ```bash
