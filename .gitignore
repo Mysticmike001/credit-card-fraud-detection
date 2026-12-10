@@ -1,0 +1,14 @@
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+.env
+.DS_Store
+
+# Downloaded Kaggle dataset
+creditcard.csv
+creditcard.csv.zip
